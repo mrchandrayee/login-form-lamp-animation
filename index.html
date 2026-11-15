@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <title>Login Form Lamp Animation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <h1>Login form lamp Animation</h1>
+
+    <section class="stage" aria-label="Lamp illuminated login form">
+      <div class="lamp" id="lamp">
+        <span class="wire"></span>
+        <button class="lamp-shade" id="lampToggle" type="button" aria-label="Toggle lamp" aria-pressed="true"></button>
+        <span class="bulb"></span>
+        <button class="pull-cord" id="pullCord" type="button" aria-label="Pull lamp cord"></button>
+      </div>
+      <div class="light-beam" aria-hidden="true"></div>
+
+      <form class="login-card" id="loginForm">
+        <h2>Welcome</h2>
+        <div class="input-box">
+          <label for="username">Username</label>
+          <input id="username" name="username" type="text" autocomplete="username" required>
+        </div>
+        <div class="input-box">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required>
+        </div>
+        <button class="sign-in" type="submit">Sign In</button>
+        <p class="form-message" id="formMessage" aria-live="polite"></p>
+      </form>
+      <p class="lamp-hint">Click the lamp or pull the cord to switch the light</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
